@@ -1,6 +1,13 @@
-# ProdHub — Backend (REST API)
+<div align="center">
+  <img src="./public/prodhub.png" alt="ProdHub Logo" width="72" />
+  <h1>ProdHub — Backend (REST API)</h1>
+  <p><a href="#english">English</a> | <a href="#español">Español</a></p>
+</div>
 
-[English](#english) | [Español](#español)
+<p align="center">
+  <img src="./docs/screenshots/prodhub_1.png" alt="ProdHub - Product Catalog" width="49%" />
+  <img src="./docs/screenshots/prodhub_2.png" alt="ProdHub - Register Product" width="49%" />
+</p>
 
 ---
 
